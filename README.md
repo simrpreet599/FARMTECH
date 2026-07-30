@@ -234,7 +234,7 @@ Check if API is running.
 
 ## 👨‍💻 Author
 
-**Rudransh Garg**
+**Simarpreet Kaur**
 B.Tech Student
 
 ---
